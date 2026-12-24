@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="900" alt="Animated banner">
-</div>
-
 ### Hi there 👋 I'm Saishree Dehury
 
 > [CSE] student at [KIIT], [ODISHA]
@@ -13,7 +9,6 @@ I'm a student who enjoys learning about technology and building projects. I'm wo
 ### Programming Languages 🌐
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 
@@ -32,6 +27,5 @@ I'm a student who enjoys learning about technology and building projects. I'm wo
 
 ### 🤝🏻 Connect with Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Saishree%20Dehury-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID/)
-[![Email](https://img.shields.io/badge/Email-Contact%20me-blue?style=flat&logo=google&logoColor=white)](mailto:YOUR-EMAIL@example.com)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow%20me-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/YOUR-INSTAGRAM-ID/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Saishree%20Dehury-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/saishreedehury/)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-blue?style=flat&logo=google&logoColor=white)](mailto:saishreedehury83@gmail.com)
