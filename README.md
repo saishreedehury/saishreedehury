@@ -1,6 +1,6 @@
 ### Hi there 👋 I'm Saishree Dehury
 
-> [CSE] student at [KIIT], [ODISHA]
+
 
 <img src="https://komarev.com/ghpvc/?username=saishreedehury" alt="Profile views" />
 
